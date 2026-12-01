@@ -88,7 +88,7 @@ function heroSpritesHtml() {
   if (art.id === 'paper') {
     return `
         <img class="hs hs-star" src="${BASE}paper/star.png?v=8" alt="" />
-        <img class="hs hs-tree" src="${BASE}paper/tree.png?v=8" alt="" />
+        <img class="hs hs-tree" src="${BASE}paper/tree.png?v=9" alt="" />
         <img class="hs hs-gift" src="${BASE}paper/gift.png?v=8" alt="" />
         <img class="hs hs-bell" src="${BASE}paper/bell.png?v=8" alt="" />
         <img class="hs hs-hat" src="${BASE}paper/santa-hat.png?v=8" alt="" />
