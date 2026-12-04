@@ -63,14 +63,14 @@ function heroSpritesHtml() {
     `
   }
   return `
-        <img class="hs hs-tree" src="${BASE}pixel/tree.png?v=30" alt="" />
-        <img class="hs hs-gift" src="${BASE}pixel/gift.png?v=30" alt="" />
+        <img class="hs hs-tree" src="${BASE}pixel/tree.png?v=31" alt="" />
+        <img class="hs hs-gift" src="${BASE}pixel/gift.png?v=31" alt="" />
         <img class="hs hs-bell" src="${BASE}pixel/bell.png" alt="" />
-        <img class="hs hs-hat" src="${BASE}pixel/santa-hat.png?v=30" alt="" />
-        <img class="hs hs-antlers" src="${BASE}pixel/antlers.png?v=30" alt="" />
-        <img class="hs hs-cane" src="${BASE}pixel/frame/deco-0.png?v=30" alt="" />
-        <img class="hs hs-holly" src="${BASE}pixel/frame/deco-1.png?v=30" alt="" />
-        <img class="hs hs-pine" src="${BASE}pixel/frame/deco-7.png?v=30" alt="" />
+        <img class="hs hs-hat" src="${BASE}pixel/santa-hat.png?v=31" alt="" />
+        <img class="hs hs-antlers" src="${BASE}pixel/antlers.png?v=31" alt="" />
+        <img class="hs hs-cane" src="${BASE}pixel/frame/deco-0.png?v=31" alt="" />
+        <img class="hs hs-holly" src="${BASE}pixel/frame/deco-1.png?v=31" alt="" />
+        <img class="hs hs-pine" src="${BASE}pixel/frame/deco-7.png?v=31" alt="" />
   `
 }
 

@@ -90,14 +90,14 @@ function heroSpritesHtml() {
     `
   }
   return `
-        <img class="hs hs-tree" src="${BASE}pixel/tree.png?v=30" alt="" />
-        <img class="hs hs-gift" src="${BASE}pixel/gift.png?v=30" alt="" />
+        <img class="hs hs-tree" src="${BASE}pixel/tree.png?v=31" alt="" />
+        <img class="hs hs-gift" src="${BASE}pixel/gift.png?v=31" alt="" />
         <img class="hs hs-bell" src="${BASE}pixel/bell.png" alt="" />
-        <img class="hs hs-hat" src="${BASE}pixel/santa-hat.png?v=30" alt="" />
-        <img class="hs hs-antlers" src="${BASE}pixel/antlers.png?v=30" alt="" />
-        <img class="hs hs-cane" src="${BASE}pixel/frame/deco-0.png?v=30" alt="" />
-        <img class="hs hs-holly" src="${BASE}pixel/frame/deco-1.png?v=30" alt="" />
-        <img class="hs hs-pine" src="${BASE}pixel/frame/deco-7.png?v=30" alt="" />
+        <img class="hs hs-hat" src="${BASE}pixel/santa-hat.png?v=31" alt="" />
+        <img class="hs hs-antlers" src="${BASE}pixel/antlers.png?v=31" alt="" />
+        <img class="hs hs-cane" src="${BASE}pixel/frame/deco-0.png?v=31" alt="" />
+        <img class="hs hs-holly" src="${BASE}pixel/frame/deco-1.png?v=31" alt="" />
+        <img class="hs hs-pine" src="${BASE}pixel/frame/deco-7.png?v=31" alt="" />
   `
 }
 
@@ -129,7 +129,7 @@ app.innerHTML = `
             ? ''
             : `<div class="style-picker" role="navigation" aria-label="画风切换">
           <span class="style-picker-label">画风</span>
-          <a class="style-chip" href="${styleHomeHref('pixel', BASE)}" aria-current="${art.id === 'pixel' ? '30' : 'false'}">像素雪夜</a>
+          <a class="style-chip" href="${styleHomeHref('pixel', BASE)}" aria-current="${art.id === 'pixel' ? '31' : 'false'}">像素雪夜</a>
           <a class="style-chip" href="${styleHomeHref('vintage', BASE)}" aria-current="${art.id === 'vintage' ? '30' : '30'}">复古明信片</a>
           <a class="style-chip" href="${styleHomeHref('paper', BASE)}" aria-current="${art.id === 'paper' ? '30' : 'false'}">纸艺立体</a>
         </div>`
@@ -236,7 +236,7 @@ function seedViewportFrame() {
       ]
         .filter(Boolean)
         .join(';')
-      const decoVer = art.id === 'pixel' ? '30' : art.id === 'paper' ? '30' : '1'
+      const decoVer = art.id === 'pixel' ? '31' : art.id === 'paper' ? '30' : '1'
       return `<img class="vf-pixel" src="${BASE}${assetRoot}/frame/deco-${p.i}.png?v=${decoVer}" alt="" style="${pos}" data-i="${idx}" />`
     })
     .join('')
