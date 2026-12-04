@@ -183,9 +183,9 @@ function seedAmbientSnow() {
   const paperFlakes =
     art.id === 'paper'
       ? [
-          `${BASE}paper/snowflake.png?v=8`,
-          `${BASE}paper/snowflake-b.png?v=8`,
-          `${BASE}paper/snowflake-c.png?v=8`,
+          `${BASE}paper/snowflake.png?v=32`,
+          `${BASE}paper/snowflake-b.png?v=32`,
+          `${BASE}paper/snowflake-c.png?v=32`,
         ]
       : null
   const count = paperFlakes ? 16 : 22
