@@ -74,51 +74,51 @@ const assetRoot = art.assetRoot
 function heroSpritesHtml() {
   if (art.id === 'vintage') {
     return `
-        <img class="hs hs-stamp" src="${BASE}vintage/stamp.png?v=6" alt="" />
-        <img class="hs hs-tree" src="${BASE}vintage/tree.png?v=6" alt="" />
-        <img class="hs hs-wreath" src="${BASE}vintage/wreath.png?v=6" alt="" />
-        <img class="hs hs-gift" src="${BASE}vintage/gift.png?v=6" alt="" />
-        <img class="hs hs-bell" src="${BASE}vintage/bell.png?v=6" alt="" />
-        <img class="hs hs-hat" src="${BASE}vintage/santa-hat.png?v=6" alt="" />
-        <img class="hs hs-candle" src="${BASE}vintage/candle.png?v=6" alt="" />
-        <img class="hs hs-holly" src="${BASE}vintage/frame/deco-0.png?v=6" alt="" />
-        <img class="hs hs-pine" src="${BASE}vintage/frame/deco-2.png?v=6" alt="" />
+        <img class="hs hs-stamp" src="${BASE}vintage/stamp.png?v=30" alt="" />
+        <img class="hs hs-tree" src="${BASE}vintage/tree.png?v=30" alt="" />
+        <img class="hs hs-wreath" src="${BASE}vintage/wreath.png?v=30" alt="" />
+        <img class="hs hs-gift" src="${BASE}vintage/gift.png?v=30" alt="" />
+        <img class="hs hs-bell" src="${BASE}vintage/bell.png?v=30" alt="" />
+        <img class="hs hs-hat" src="${BASE}vintage/santa-hat.png?v=30" alt="" />
+        <img class="hs hs-candle" src="${BASE}vintage/candle.png?v=30" alt="" />
+        <img class="hs hs-holly" src="${BASE}vintage/frame/deco-0.png?v=30" alt="" />
+        <img class="hs hs-pine" src="${BASE}vintage/frame/deco-2.png?v=30" alt="" />
     `
   }
   if (art.id === 'paper') {
     return `
-        <img class="hs hs-star" src="${BASE}paper/star.png?v=12" alt="" />
-        <img class="hs hs-tree" src="${BASE}paper/tree.png?v=12" alt="" />
-        <img class="hs hs-gift" src="${BASE}paper/gift.png?v=8" alt="" />
-        <img class="hs hs-bell" src="${BASE}paper/bell.png?v=8" alt="" />
-        <img class="hs hs-hat" src="${BASE}paper/santa-hat.png?v=8" alt="" />
-        <img class="hs hs-bow" src="${BASE}paper/bow.png?v=8" alt="" />
-        <img class="hs hs-ornament" src="${BASE}paper/ornament.png?v=8" alt="" />
-        <img class="hs hs-holly" src="${BASE}paper/frame/deco-0.png?v=8" alt="" />
-        <img class="hs hs-pine" src="${BASE}paper/frame/deco-2.png?v=8" alt="" />
+        <img class="hs hs-star" src="${BASE}paper/star.png?v=30" alt="" />
+        <img class="hs hs-tree" src="${BASE}paper/tree.png?v=30" alt="" />
+        <img class="hs hs-gift" src="${BASE}paper/gift.png?v=30" alt="" />
+        <img class="hs hs-bell" src="${BASE}paper/bell.png?v=30" alt="" />
+        <img class="hs hs-hat" src="${BASE}paper/santa-hat.png?v=30" alt="" />
+        <img class="hs hs-bow" src="${BASE}paper/bow.png?v=30" alt="" />
+        <img class="hs hs-ornament" src="${BASE}paper/ornament.png?v=30" alt="" />
+        <img class="hs hs-holly" src="${BASE}paper/frame/deco-0.png?v=30" alt="" />
+        <img class="hs hs-pine" src="${BASE}paper/frame/deco-2.png?v=30" alt="" />
     `
   }
   if (art.id === 'neon') {
     return `
-        <img class="hs hs-tree" src="${BASE}neon/tree.png?v=8" alt="" />
-        <img class="hs hs-gift" src="${BASE}neon/gift.png?v=8" alt="" />
-        <img class="hs hs-bell" src="${BASE}neon/bell.png?v=8" alt="" />
-        <img class="hs hs-hat" src="${BASE}neon/santa-hat.png?v=8" alt="" />
-        <img class="hs hs-antlers" src="${BASE}neon/antlers.png?v=8" alt="" />
-        <img class="hs hs-cane" src="${BASE}neon/frame/deco-0.png?v=8" alt="" />
-        <img class="hs hs-holly" src="${BASE}neon/frame/deco-1.png?v=8" alt="" />
-        <img class="hs hs-pine" src="${BASE}neon/frame/deco-6.png?v=8" alt="" />
+        <img class="hs hs-tree" src="${BASE}neon/tree.png?v=30" alt="" />
+        <img class="hs hs-gift" src="${BASE}neon/gift.png?v=30" alt="" />
+        <img class="hs hs-bell" src="${BASE}neon/bell.png?v=30" alt="" />
+        <img class="hs hs-hat" src="${BASE}neon/santa-hat.png?v=30" alt="" />
+        <img class="hs hs-antlers" src="${BASE}neon/antlers.png?v=30" alt="" />
+        <img class="hs hs-cane" src="${BASE}neon/frame/deco-0.png?v=30" alt="" />
+        <img class="hs hs-holly" src="${BASE}neon/frame/deco-1.png?v=30" alt="" />
+        <img class="hs hs-pine" src="${BASE}neon/frame/deco-6.png?v=30" alt="" />
     `
   }
   return `
-        <img class="hs hs-tree" src="${BASE}pixel/tree.png?v=49" alt="" />
-        <img class="hs hs-gift" src="${BASE}pixel/gift.png?v=52" alt="" />
+        <img class="hs hs-tree" src="${BASE}pixel/tree.png?v=30" alt="" />
+        <img class="hs hs-gift" src="${BASE}pixel/gift.png?v=30" alt="" />
         <img class="hs hs-bell" src="${BASE}pixel/bell.png" alt="" />
-        <img class="hs hs-hat" src="${BASE}pixel/santa-hat.png?v=3" alt="" />
-        <img class="hs hs-antlers" src="${BASE}pixel/antlers.png?v=2" alt="" />
-        <img class="hs hs-cane" src="${BASE}pixel/frame/deco-0.png?v=53" alt="" />
-        <img class="hs hs-holly" src="${BASE}pixel/frame/deco-1.png?v=53" alt="" />
-        <img class="hs hs-pine" src="${BASE}pixel/frame/deco-7.png?v=53" alt="" />
+        <img class="hs hs-hat" src="${BASE}pixel/santa-hat.png?v=30" alt="" />
+        <img class="hs hs-antlers" src="${BASE}pixel/antlers.png?v=30" alt="" />
+        <img class="hs hs-cane" src="${BASE}pixel/frame/deco-0.png?v=30" alt="" />
+        <img class="hs hs-holly" src="${BASE}pixel/frame/deco-1.png?v=30" alt="" />
+        <img class="hs hs-pine" src="${BASE}pixel/frame/deco-7.png?v=30" alt="" />
   `
 }
 
@@ -150,10 +150,10 @@ app.innerHTML = `
             ? ''
             : `<div class="style-picker" role="navigation" aria-label="画风切换">
           <span class="style-picker-label">画风</span>
-          <a class="style-chip" href="${styleHomeHref('pixel', BASE)}" aria-current="${art.id === 'pixel' ? 'page' : 'false'}">像素雪夜</a>
-          <a class="style-chip" href="${styleHomeHref('vintage', BASE)}" aria-current="${art.id === 'vintage' ? 'page' : 'false'}">复古明信片</a>
-          <a class="style-chip" href="${styleHomeHref('paper', BASE)}" aria-current="${art.id === 'paper' ? 'page' : 'false'}">纸艺立体</a>
-          <a class="style-chip" href="${styleHomeHref('neon', BASE)}" aria-current="${art.id === 'neon' ? 'page' : 'false'}">霓虹</a>
+          <a class="style-chip" href="${styleHomeHref('pixel', BASE)}" aria-current="${art.id === 'pixel' ? '30' : 'false'}">像素雪夜</a>
+          <a class="style-chip" href="${styleHomeHref('vintage', BASE)}" aria-current="${art.id === 'vintage' ? '30' : '30'}">复古明信片</a>
+          <a class="style-chip" href="${styleHomeHref('paper', BASE)}" aria-current="${art.id === 'paper' ? '30' : 'false'}">纸艺立体</a>
+          <a class="style-chip" href="${styleHomeHref('neon', BASE)}" aria-current="${art.id === 'neon' ? '30' : 'false'}">霓虹</a>
         </div>`
         }
         <p class="privacy-note">画面仅在浏览器本地处理，不会上传。</p>
@@ -259,7 +259,7 @@ function seedViewportFrame() {
         .filter(Boolean)
         .join(';')
       const decoVer =
-        art.id === 'pixel' ? '53' : art.id === 'paper' ? '8' : art.id === 'neon' ? '8' : '6'
+        art.id === 'pixel' ? '30' : art.id === 'paper' ? '30' : art.id === 'neon' ? '30' : '30'
       return `<img class="vf-pixel" src="${BASE}${assetRoot}/frame/deco-${p.i}.png?v=${decoVer}" alt="" style="${pos}" data-i="${idx}" />`
     })
     .join('')
@@ -631,9 +631,9 @@ function seedAmbientSnow() {
   if (!root) return
   if (art.id === 'neon') {
     const flakes = [
-      `${BASE}neon/snowflake.png?v=4`,
-      `${BASE}neon/snowflake-b.png?v=4`,
-      `${BASE}neon/snowflake-c.png?v=4`,
+      `${BASE}neon/snowflake.png?v=30`,
+      `${BASE}neon/snowflake-b.png?v=30`,
+      `${BASE}neon/snowflake-c.png?v=30`,
     ]
     const n = 22
     const flashBudget = Math.max(1, Math.floor(n * 0.08)) // ≤8%
@@ -666,9 +666,9 @@ function seedAmbientSnow() {
   }
   if (art.id === 'paper') {
     const paperFlakes = [
-      `${BASE}paper/snowflake.png?v=8`,
-      `${BASE}paper/snowflake-b.png?v=8`,
-      `${BASE}paper/snowflake-c.png?v=8`,
+      `${BASE}paper/snowflake.png?v=30`,
+      `${BASE}paper/snowflake-b.png?v=30`,
+      `${BASE}paper/snowflake-c.png?v=30`,
     ]
     for (let i = 0; i < 18; i++) {
       const img = document.createElement('img')
@@ -690,7 +690,7 @@ function seedAmbientSnow() {
     for (let i = 0; i < 18; i++) {
       const img = document.createElement('img')
       img.className = 'ambient-flake'
-      img.src = `${BASE}vintage/snowflake.png?v=6`
+      img.src = `${BASE}vintage/snowflake.png?v=30`
       img.alt = ''
       img.style.left = `${Math.random() * 100}%`
       img.style.animationDuration = `${10 + Math.random() * 16}s`

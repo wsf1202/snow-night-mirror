@@ -5,8 +5,8 @@ import { loadImage } from './pixelAssets.js'
 
 const BASE = import.meta.env.BASE_URL
 const N = `${BASE}neon`
-const VER = '8'
-const FLAKE_VER = '4'
+const VER = '30'
+const FLAKE_VER = '30'
 
 export const NEON = {
   guideSnow: `${N}/guide-snow.jpg?v=${VER}`,
