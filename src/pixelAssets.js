@@ -68,20 +68,20 @@ export function loadImage(src, { scrubMagenta = false } = {}) {
 const BASE = import.meta.env.BASE_URL
 
 export const PIXEL = {
-  guideSnow: `${BASE}pixel/guide-snow.jpg?v=31`,
-  guideGift: `${BASE}pixel/guide-gift.jpg?v=31`,
-  guideBell: `${BASE}pixel/guide-bell.jpg?v=31`,
-  guideAntlers: `${BASE}pixel/guide-antlers.jpg?v=31`,
-  guideHat: `${BASE}pixel/guide-hat.jpg?v=31`,
-  guideNext: `${BASE}pixel/guide-next.jpg?v=31`,
-  guideTree: `${BASE}pixel/guide-tree.jpg?v=31`,
-  santaHat: `${BASE}pixel/santa-hat.png?v=31`,
-  antlers: `${BASE}pixel/antlers.png?v=31`,
-  gift: `${BASE}pixel/gift.png?v=31`,
-  giftBox: `${BASE}pixel/gift-box.png?v=31`,
-  giftLid: `${BASE}pixel/gift-lid.png?v=31`,
+  guideSnow: `${BASE}pixel/guide-snow.jpg?v=32`,
+  guideGift: `${BASE}pixel/guide-gift.jpg?v=32`,
+  guideBell: `${BASE}pixel/guide-bell.jpg?v=32`,
+  guideAntlers: `${BASE}pixel/guide-antlers.jpg?v=32`,
+  guideHat: `${BASE}pixel/guide-hat.jpg?v=32`,
+  guideNext: `${BASE}pixel/guide-next.jpg?v=32`,
+  guideTree: `${BASE}pixel/guide-tree.jpg?v=32`,
+  santaHat: `${BASE}pixel/santa-hat.png?v=32`,
+  antlers: `${BASE}pixel/antlers.png?v=32`,
+  gift: `${BASE}pixel/gift.png?v=32`,
+  giftBox: `${BASE}pixel/gift-box.png?v=32`,
+  giftLid: `${BASE}pixel/gift-lid.png?v=32`,
   bell: `${BASE}pixel/bell.png`,
-  tree: `${BASE}pixel/tree.png?v=31`,
+  tree: `${BASE}pixel/tree.png?v=32`,
 }
 
 export async function preloadPixelAssets() {
